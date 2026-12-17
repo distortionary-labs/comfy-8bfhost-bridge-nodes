@@ -152,3 +152,5 @@ $ EIGHTBF_HOST=../8bf-host/target/debug/8bf-host make test
 MIT. See `LICENSE`. Photoshop is a trademark of Adobe.
 
 8bf-host is a separate project, licensed under MIT or Apache-2.0. It is not included here; install it yourself as described above.
+
+comfy-8bfhost-bridge-nodes is maintained by [Distortionary](https://distortionary.com).
